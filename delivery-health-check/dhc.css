@@ -1,0 +1,44 @@
+/* Delivery Health Check styles (dark theme, loaded after theme.css) */
+.hc-me{color:var(--ink-soft);max-width:66ch;margin-top:10px}
+.dhc-sec{padding:34px 0 20px}
+.dhc-card{margin:0 0 20px;padding:26px 28px;border-radius:18px;border:1px solid var(--rule);background:linear-gradient(160deg,#0b2e36,#071f26)}
+.dhc-card h2{margin:0 0 10px}
+.dhc-kicker{margin:0 0 6px;color:#9fd3b4;font:500 .8rem "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.dhc-why{color:var(--ink-soft);max-width:70ch;margin:0 0 18px}
+.dhc-points{padding-left:1.1em;margin:0 0 20px}.dhc-points li{margin:0 0 8px}
+.dhc-prog{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.dhc-prog i{flex:1;height:6px;border-radius:99px;background:rgba(159,211,180,.15);overflow:hidden}.dhc-prog b{display:block;height:100%;background:#9fd3b4;border-radius:99px;transition:width .4s}
+.dhc-prog-t{font:500 .8rem "IBM Plex Mono",monospace;color:var(--ink-soft);white-space:nowrap}
+.dhc-q{border:0;margin:0 0 18px;padding:16px 18px;border-radius:14px;background:#0b2e36;border:1px solid var(--rule)}
+.dhc-q legend{float:left;width:100%;margin:0 0 4px;padding:0 6px;margin-left:-6px;font-weight:600;line-height:1.45;max-width:100%}
+.dhc-scale{clear:both;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.dhc-scale label{position:relative;cursor:pointer}
+.dhc-scale input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.dhc-scale span{display:block;text-align:center;padding:10px 6px;border:1px solid var(--rule);border-radius:10px;font-size:.88rem;color:var(--ink-soft);transition:border-color .2s,background .2s,color .2s}
+.dhc-scale label:hover span{border-color:#9fd3b4;color:#fff}
+.dhc-scale input:checked+span{background:rgba(159,211,180,.18);border-color:#9fd3b4;color:#fff;font-weight:700}
+.dhc-scale input:focus-visible+span{outline:2px solid #9fd3b4;outline-offset:2px}
+.dhc-nav{display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+.dhc-nav .btn[disabled]{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+.dhc-hint{color:var(--ink-soft);font-size:.88rem;margin:10px 0 0;text-align:right}
+.dhc-hero{display:grid;grid-template-columns:1fr minmax(240px,340px);gap:24px;align-items:center;border-color:#9fd3b4;box-shadow:0 0 40px -16px rgba(159,211,180,.6)}
+.dhc-big{margin:0;line-height:1}.dhc-big strong{font:700 4.2rem "IBM Plex Mono",monospace;color:#9fd3b4}.dhc-big span{font:500 1.2rem "IBM Plex Mono",monospace;color:var(--ink-soft)}
+.dhc-badge{display:inline-block;margin:10px 0 8px;padding:4px 12px;border-radius:99px;font:500 .78rem "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;border:1px solid}
+.dhc-exposed.dhc-badge{color:#ff9d8a;border-color:#ff9d8a;background:rgba(255,157,138,.12)}
+.dhc-watch.dhc-badge{color:#f0c75e;border-color:#f0c75e;background:rgba(240,199,94,.12)}
+.dhc-sound.dhc-badge{color:#5fe0a0;border-color:#5fe0a0;background:rgba(95,224,160,.12)}
+.dhc-radar{width:100%;height:auto}.dhc-radar .grid{fill:none;stroke:rgba(159,211,180,.22);stroke-width:1}.dhc-radar .area{fill:rgba(159,211,180,.25);stroke:#9fd3b4;stroke-width:2}.dhc-radar .dot{fill:#9fd3b4}.dhc-radar .lbl{fill:#9db8b4;font:500 12px "IBM Plex Mono",monospace}
+.dhc-row{display:grid;grid-template-columns:minmax(200px,300px) 1fr 110px;gap:12px;align-items:center;margin:0 0 10px;font-size:.92rem}
+.dhc-row i{height:9px;border-radius:99px;background:rgba(159,211,180,.15);overflow:hidden}.dhc-row b{display:block;height:100%;border-radius:99px}
+b.dhc-exposed{background:#ff9d8a}b.dhc-watch{background:#f0c75e}b.dhc-sound{background:#5fe0a0}
+.dhc-row em{font:500 .78rem "IBM Plex Mono",monospace;color:var(--ink-soft);font-style:normal}
+.dhc-gaps{border-color:#ff9d8a}
+.dhc-pri{padding:16px 0;border-top:1px solid var(--rule)}.dhc-pri:first-of-type{border-top:0}
+.dhc-pri h3{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 6px;font-size:1.1rem}
+.dhc-pri .dhc-badge{margin:0}
+.dhc-num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#9fd3b4;color:#0e3b45;font:700 .85rem "IBM Plex Mono",monospace}
+.dhc-more summary{cursor:pointer;font-weight:700}
+.dhc-cta{border-color:#9fd3b4}
+.dhc-edit{margin:0 0 20px}
+@media(max-width:700px){.dhc-scale{grid-template-columns:1fr 1fr}.dhc-hero{grid-template-columns:1fr}.dhc-row{grid-template-columns:1fr 100px}.dhc-row i{grid-column:1/3;order:3}.dhc-card{padding:20px 16px}}
+@media print{.site-head,.doors,.site-foot,.dhc-nav,.dhc-cta .sp-actions,.dhc-edit,.page-head .hc-me{display:none!important}body,html{background:#fff!important;color:#111!important}.dhc-card{background:#fff!important;border-color:#999!important;color:#111!important;break-inside:avoid}h1,h2,h3,.dhc-big strong{color:#111!important;-webkit-text-fill-color:#111!important;background:none!important}.dhc-why,.dhc-prog-t,.dhc-row em{color:#444!important}}
