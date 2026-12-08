@@ -86,7 +86,14 @@
         <p id="hc-next-txt"></p>
         <h3 class="hc-vh">Your videos, one for each habit you ticked</h3>
         <ul class="hc-vids" id="hc-vids"></ul>
-        <p class="sp-actions"><a class="btn" href="https://criscalin.beehiiv.com/subscribe" rel="noopener">Get the free guide “Calm before you answer”</a> <a class="btn btn-ghost" href="https://criscalin.com/videos/" rel="noopener">See all videos</a></p>
+        <div class="hc-guide">
+          <p class="hc-gk">Your free guide</p>
+          <p class="hc-gt" id="hc-gt"></p>
+          <p class="hc-gd">One page, three small steps, with the studies behind them and the books I would read next. It lands in your inbox within a minute.</p>
+          <p class="sp-actions"><a class="btn" id="hc-gb" href="#">Email me this guide</a> <a class="btn btn-ghost" href="https://criscalin.com/videos/" rel="noopener">See all videos</a></p>
+          <p class="hc-go">Want the other two as well? <a id="hc-o1" href="#"></a> · <a id="hc-o2" href="#"></a></p>
+          <p class="hc-gn">The button opens your email app with everything filled in: just press Send. No email app? Write to <span class="mail-addr">iamcriscalin@gmail.com</span> with the subject <span id="hc-gs"></span>. I use your address only to send the guide.</p>
+        </div>
         <p>I am also building an app for exactly this, <strong>Better at Work</strong>: one small habit at a time, in about 66 days, adapted to your pace. On Google Play from January 2027. <a href="https://criscalin.beehiiv.com/subscribe" rel="noopener">Join the waitlist</a>.</p>
         <p class="sp-actions"><a class="btn btn-ghost" href="https://calendly.com/cristina-liliana-calin/20-min-intro" rel="noopener">Book a free 20-minute call with me</a></p>
       </div>
@@ -112,6 +119,12 @@
 .hc-next{margin:20px 0;padding:24px;border-radius:16px;border:1px solid #9fd3b4;box-shadow:0 0 40px -16px rgba(159,211,180,.6)}.hc-next h2{margin-top:0}
 .hc-me{color:var(--ink-soft);max-width:62ch;margin-top:10px}
 .hc-vh{margin-top:24px!important}
+.hc-guide{margin:22px 0;padding:20px 22px;border-radius:14px;background:rgba(159,211,180,.08);border:1px solid var(--rule)}
+.hc-gk{margin:0;color:#9fd3b4;font:500 .8rem "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.hc-gt{margin:6px 0 6px;font-size:1.35rem;font-weight:600;color:#fff}
+.hc-gd{margin:0 0 4px;color:var(--ink-soft)}
+.hc-go{margin:6px 0 0;font-size:.92rem}.hc-go a{color:#9fd3b4}
+.hc-gn{margin:10px 0 0;font-size:.82rem;color:var(--ink-soft)}.hc-gn .mail-addr{color:#e8f1ee}
 .hc-vids{list-style:none;padding:0;margin:0 0 18px}.hc-vids li{margin:0 0 8px}.hc-vids a{display:flex;gap:10px;align-items:center;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;color:#e8f1ee;text-decoration:none}.hc-vids a:hover{border-color:#9fd3b4}.hc-vids a::before{content:"▶";color:#9fd3b4;font-size:.8rem}
 @media(max-width:640px){.hc-bars p{grid-template-columns:1fr 40px}.hc-bars i{grid-column:1/3}}
 </style>
@@ -124,6 +137,9 @@ for(var i=0;i<3;i++){document.getElementById("b"+i).style.width=a[i]*20+"%";docu
 if(s===0){m.textContent="Tick the habits you recognise. Be honest: this is only for you.";nx.hidden=true;return}
 var hi=0;for(i=1;i<3;i++)if(a[i]>a[hi])hi=i;
 m.textContent=s<=3?"A few hidden habits. Small ones, but small habits are the ones that last.":s<=8?"You see yourself clearly, and that is where change starts.":"You recognised a lot. That is a strength: you cannot change what you do not notice.";
+var G=["Your time is not free","Your head is still at work","It\u2019s not what you said"],mk=function(i){var sub="Send me guide "+(i+1)+": "+G[i].replace("\u2019","'");return{sub:sub,href:"mailto:iamcriscalin@gmail.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent("Hi Cris, please send me the free guide \u201c"+G[i]+"\u201d. Thank you!")}};
+var g=mk(hi);document.getElementById("hc-gt").textContent="\u201c"+G[hi]+"\u201d";document.getElementById("hc-gb").href=g.href;document.getElementById("hc-gs").textContent="\u201c"+g.sub+"\u201d";
+var o=[0,1,2].filter(function(k){return k!==hi});["hc-o1","hc-o2"].forEach(function(id,j){var e=document.getElementById(id);e.href=mk(o[j]).href;e.textContent=G[o[j]]});
 nt.textContent=T[hi]+" In my app, this is the “"+P[hi]+"” program.";
 nx.hidden=false}
 qs.forEach(function(q){q.addEventListener("change",u)})})();
