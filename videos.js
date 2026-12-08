@@ -73,8 +73,10 @@
     var src = list.getAttribute("data-src") || "videos.json";
     var kind = list.getAttribute("data-kind") || "shorts";
     var fb = kind === "shorts" ? FALLBACK : null;
-    fetch(src, {cache: "no-cache"})
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    // Live list from criscalin.com (refreshed daily from YouTube), local copy as fallback.
+    function get(u) { return fetch(u, {cache: "no-cache"}).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+    get("https://criscalin.com/videos.json")
+      .catch(function () { return get(src); })
       .then(function (d) { render(list, d && d[kind], fb); })
       .catch(function () { render(list, null, fb); });
   });
