@@ -39,3 +39,8 @@ input,textarea,select{background:#0b2e36;color:var(--ink);border-color:var(--rul
 .doors{background:#0b2e36;color:var(--ink);border-top:1px solid var(--rule)}
 .doors-h,.door-label strong{color:#fff}.doors-sub,.door-desc,.door-name{color:var(--ink-soft);opacity:1}
 .door-state{border-color:rgba(159,211,180,.35);color:var(--ink)}.is-here .door-state{background:#9fd3b4;color:#0e3b45;border-color:#9fd3b4}
+
+/* highlighted test links in the top bar */
+.site-head nav a.nav-test{color:#9fd3b4;border:1px solid #9fd3b4;padding:.3rem .8rem;border-radius:999px;font-weight:700;background:rgba(159,211,180,.08);white-space:nowrap}
+.site-head nav a.nav-test:hover{background:rgba(159,211,180,.2);color:#fff;text-decoration:none}
+.site-head nav a.nav-test[aria-current="page"]{background:#9fd3b4;color:#0e3b45}
