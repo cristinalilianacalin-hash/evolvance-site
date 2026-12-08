@@ -60,6 +60,7 @@
         cap.className = "short-title";
         cap.textContent = title;
         li.textContent = "";
+        li.className = "playing";
         li.appendChild(f);
         li.appendChild(cap);
         f.focus();
