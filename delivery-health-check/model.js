@@ -7,8 +7,8 @@ window.DHC_MODEL = {
   version: "2.0",
   scale: [
     { label: "Not true", v: 0 },
-    { label: "Sometimes", v: 1 },
-    { label: "Mostly", v: 2 },
+    { label: "Less than 50% true", v: 1 },
+    { label: "Mostly true", v: 2 },
     { label: "Fully true", v: 3 }
   ],
   bands: [

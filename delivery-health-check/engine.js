@@ -19,7 +19,7 @@ function intro(){var c=el("div","dhc-card");
   c.appendChild(el("h2",null,"How this works"));
   var ul=el("ul","dhc-points");
   ["I ask "+total()+" statements across "+cats.length+" areas where delivery most often goes wrong. It takes about 8 minutes.",
-   "For each statement, choose how true it is for your project today. Answer for the project as it is, not as it should be.",
+   "For each statement, choose how true it is for this project today: not true, less than 50% true, mostly true, or fully true. Answer for the project as it is, not as it should be.",
    "You get a score per area, your three priorities, and one concrete next step for each. A score is a conversation starter, not a verdict.",
    "Everything stays in your browser. Nothing is stored or sent anywhere."].forEach(function(t){ul.appendChild(el("li",null,t))});
   c.appendChild(ul);
