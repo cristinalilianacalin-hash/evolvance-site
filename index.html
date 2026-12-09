@@ -266,11 +266,11 @@ nav a,.brand{white-space:nowrap}nav{gap:16px}.nav-test{border:1px solid var(--mi
           </div>
         </div>
         <div class="sp-media">
-          <div class="sp-player sp-soon" role="img" aria-label="Highlight video from the talk, coming soon">
-            <img src="img/devcon-talk-800.jpg" width="800" height="533" alt="" loading="lazy">
-            <span class="sp-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></span>
-            <span class="sp-label" aria-hidden="true">Highlight video · coming soon</span>
-            <!-- TODO: DevCon highlight video. Add the MP4 as video/devcon-highlight.mp4 and set talks[0].highlight_video.src in _data/catalog.json -->
+          <div class="sp-player">
+            <video controls preload="none" playsinline poster="img/devcon-cover.jpg" aria-label="Highlight video from my DevCon 2025 talk: Beyond Innovation, The Era of Meaningful Tech">
+              <source src="video/devcon-highlight.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
           </div>
           <figure class="sp-thumb">
             <img src="img/devcon-closeup-800.jpg" width="800" height="1000" alt="Cris Calin on stage at DevCon 2025, explaining a point to the audience." loading="lazy">
