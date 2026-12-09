@@ -272,6 +272,13 @@ nav a,.brand{white-space:nowrap}nav{gap:16px}.nav-test{border:1px solid var(--mi
               Your browser cannot play this video.
             </video>
           </div>
+          <div class="sp-full">
+            <p class="sp-full-cap">Watch the full talk (38 min)</p>
+            <div class="sp-player" id="devcon-full">
+              <button class="sp-fullbtn" type="button" aria-label="Play the full DevCon 2025 talk: Beyond Innovation, The Era of Meaningful Tech" data-yt="-j8HVXZqDhI"><img src="img/devcon-cover.jpg" alt="" loading="lazy"><span aria-hidden="true">&#9654;</span></button>
+            </div>
+          </div>
+          <script>document.querySelectorAll('.sp-fullbtn').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title='DevCon 2025: Beyond Innovation, The Era of Meaningful Tech (full talk)';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.parentNode.replaceChild(f,b);});});</script>
           <figure class="sp-thumb">
             <img src="img/devcon-closeup-800.jpg" width="800" height="1000" alt="Cris Calin on stage at DevCon 2025, explaining a point to the audience." loading="lazy">
             <figcaption>Photo: DevCon 2025, Bucharest</figcaption>
