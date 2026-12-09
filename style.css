@@ -801,3 +801,5 @@ a.sc-row .sc-go{right:.15rem}
 .shorts li.playing .short-frame{width:min(100%,240px);aspect-ratio:9/16;height:auto}
 .shorts li.playing .short-title{width:auto;font-size:.9rem;-webkit-line-clamp:unset}
 @media (prefers-reduced-motion:reduce){.shorts .short-link img,.shorts .short-play img{transition:none}}
+
+.sp-full{margin-top:14px}.sp-full-cap{font:500 .78rem "IBM Plex Mono",monospace;color:#94b0aa;margin:0 0 8px}.sp-fullbtn{all:unset;cursor:pointer;display:block;position:relative;width:100%;height:100%}.sp-fullbtn img{width:100%;height:100%;object-fit:cover;display:block}.sp-fullbtn span{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;display:grid;place-items:center;border-radius:50%;border:1.5px solid rgba(255,255,255,.75);background:rgba(10,36,42,.55);color:#fff;font-size:22px}.sp-fullbtn:focus-visible{outline:2px solid #7fd6b8;outline-offset:3px}.sp-player iframe{display:block;width:100%;height:100%;border:0}
