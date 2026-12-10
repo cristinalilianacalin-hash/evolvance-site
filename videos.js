@@ -40,8 +40,14 @@
       thumb.className = "short-thumb";
       var img = document.createElement("img");
       var isLong = list.getAttribute("data-kind") === "long";
-      img.src = "https://i.ytimg.com/vi/" + v.id + "/" + (isLong ? "maxresdefault" : "oar2") + ".jpg";
-      img.onerror = function () { img.onerror = null; img.src = "https://i.ytimg.com/vi/" + v.id + "/hqdefault.jpg"; };
+      var yt = "https://i.ytimg.com/vi/" + v.id + "/";
+      if (isLong) {
+        img.src = yt + "maxresdefault.jpg";
+        img.onerror = function () { img.onerror = null; img.src = yt + "hqdefault.jpg"; };
+      } else {
+        img.src = "https://criscalin.com/img/shorts/hi/" + v.id + ".webp";
+        img.onerror = function () { img.onerror = function () { img.onerror = null; img.src = yt + "hqdefault.jpg"; }; img.src = yt + "oar2.jpg"; };
+      }
       img.alt = "";
       img.loading = "lazy";
       img.width = isLong ? 1280 : 720; img.height = isLong ? 720 : 1280;
@@ -52,20 +58,7 @@
       btn.appendChild(thumb);
       btn.appendChild(t);
       btn.addEventListener("click", function () {
-        var f = document.createElement("iframe");
-        f.className = "short-frame";
-        f.src = "https://www.youtube-nocookie.com/embed/" + v.id + "?autoplay=1&playsinline=1&rel=0";
-        f.title = title;
-        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-        f.allowFullscreen = true;
-        var cap = document.createElement("span");
-        cap.className = "short-title";
-        cap.textContent = title;
-        li.textContent = "";
-        li.className = "playing";
-        li.appendChild(f);
-        li.appendChild(cap);
-        f.focus();
+        cvPlayer.open(v.id, title, isLong, btn);
       });
       li.appendChild(btn);
       list.appendChild(li);
